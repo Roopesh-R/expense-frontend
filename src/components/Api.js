@@ -1,0 +1,1 @@
+export const host='https://expense-backend-ecw7.onrender.com/expense'
